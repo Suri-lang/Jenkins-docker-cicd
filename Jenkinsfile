@@ -24,7 +24,7 @@ pipeline {
         stage('Deploy Application') {
             steps {
                 bat '''docker rm -f my-devops-container 2>NUL
-                docker run -d --name my-devops-container -p 8081:80 my-devops-app:latest
+                docker run -d --name my-devops-container -p 8081:80 my-devops-app:latest'''
                 
             }
         }
