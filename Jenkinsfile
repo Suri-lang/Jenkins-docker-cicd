@@ -18,9 +18,6 @@ pipeline {
             }
         }
 
-           }
-        }
-
         stage('Deploy Application') {
             steps {
                 bat '''docker rm -f my-devops-container 2>NUL
@@ -28,12 +25,10 @@ pipeline {
                 
             }
         }
-         }
-        }
-
+        
         stage('Test Application') {
             steps {
-                bat 'curl.exe -f http://localhost:8081
+                bat 'curl.exe -f http://localhost:8081'
                 
             }
         }
